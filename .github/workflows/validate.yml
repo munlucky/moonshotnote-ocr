@@ -224,6 +224,12 @@ jobs:
                   "templates/slidebook-template.html",
                   "templates/example-spec.json",
               ],
+              "session-logger": [
+                  "agents/openai.yaml",
+                  "SKILL.ko.md",
+                  "references/handoff-template.md",
+                  "references/compatibility-contract.md",
+              ],
           }
 
           for expected_name, required in skills.items():

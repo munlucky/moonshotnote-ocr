@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Logger & Handoff"
+  short_description: "Generate structured, resumable session handoff documents (HANDOFF.md) and compact session logs"
+  default_prompt: "Use $session-logger to collect current workspace/git facts and write a concise, resumable HANDOFF.md with completed work, key decisions, failed attempts (dead ends), verification status, and a copy-paste next-session resume prompt."
